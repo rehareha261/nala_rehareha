@@ -23,7 +23,7 @@ export default function ProfileCard({ portraitOnSmall = false, note }: Props) {
       {/* Stacked layout (phones, tablets): the portrait only opens the About page,
           so the other sections start with their content */}
       <img
-        src="/rehareha-portrait.jpg"
+        src={`${import.meta.env.BASE_URL}rehareha-portrait.jpg`}
         alt={c.hero.imageAlt}
         width={797}
         height={1000}

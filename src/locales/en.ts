@@ -5,7 +5,9 @@
 
 import type { Content } from './fr'
 
-const CV_URL = '/CV_Nala_Rehareha.pdf'
+// Public files live under the site base (a sub-folder on GitHub Pages)
+const BASE = import.meta.env.BASE_URL
+const CV_URL = `${BASE}CV_Nala_Rehareha.pdf`
 
 export const en: Content = {
   meta: {
@@ -71,7 +73,7 @@ export const en: Content = {
     items: [
       {
         org: 'Smartelia',
-        icon: '/logos/smartelia.png',
+        icon: `${BASE}logos/smartelia.png`,
         typeBadge: 'Pro',
         statusBadge: 'In progress',
         done: false,
@@ -102,7 +104,7 @@ export const en: Content = {
       },
       {
         org: 'Virtuocode',
-        icon: '/logos/virtuocode.png',
+        icon: `${BASE}logos/virtuocode.png`,
         typeBadge: 'Pro',
         statusBadge: 'Completed',
         done: true,
@@ -266,7 +268,7 @@ export const en: Content = {
         role: 'Agentic AI Engineer & Full-Stack Developer',
         company: 'Smartelia',
         companyUrl: 'https://smartelia.com',
-        logo: '/logos/smartelia.png',
+        logo: `${BASE}logos/smartelia.png`,
         location: '',
         achievements: [
           'Built a **multi-agent AI platform** with Claude to automate marketplace catalogue production, from data structuring and image matching to SEO content and matrix generation. Targeting 75% faster matrix production (4×) for catalogue teams.',
@@ -283,7 +285,7 @@ export const en: Content = {
         role: 'Data & AI Engineering Intern',
         company: 'Virtuocode',
         companyUrl: 'https://virtuocode.ai',
-        logo: '/logos/virtuocode.png',
+        logo: `${BASE}logos/virtuocode.png`,
         location: '',
         achievements: [
           'Built a **fully autonomous AI coding agent** that converts Monday.com tasks directly into production-ready GitHub pull requests, leveraging Claude and OpenAI LLMs within a LangGraph pipeline across a rigorous multi-step workflow: code analysis, implementation, automated QA, browser testing and human validation.',
@@ -318,7 +320,7 @@ export const en: Content = {
         degree: "Master's in Computer Science, MIAGE – MBDS",
         school: 'Université Côte d’Azur',
         schoolUrl: 'https://univ-cotedazur.fr',
-        logo: '/logos/uca.png',
+        logo: `${BASE}logos/uca.png`,
         highlight: '',
         details: [
           'MBDS track (Mobiquity, Big Data and Systems Integration): Big Data, data engineering and data analysis.',
@@ -331,7 +333,7 @@ export const en: Content = {
         degree: 'Bachelor of Science in Computer Science',
         school: 'IT University Madagascar',
         schoolUrl: 'https://www.ituniversity.mg',
-        logo: '/logos/it-university.png',
+        logo: `${BASE}logos/it-university.png`,
         highlight: '',
         details: [
           'Foundations of software engineering, algorithms and systems design.',

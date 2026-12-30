@@ -6,7 +6,7 @@ export default function Cover() {
   return (
     <section id="top" className="relative h-[100svh] min-h-[540px] overflow-hidden bg-[#2c3324]">
       <img
-        src="/meadow.gif"
+        src={`${import.meta.env.BASE_URL}meadow.gif`}
         alt=""
         decoding="async"
         className="absolute inset-0 h-full w-full object-cover"

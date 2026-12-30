@@ -23,7 +23,9 @@ import type {
 } from '../types'
 
 // Le CV anglais est le seul à jour : il sert aussi pour le site français
-const CV_URL = '/CV_Nala_Rehareha.pdf'
+// Public files live under the site base (a sub-folder on GitHub Pages)
+const BASE = import.meta.env.BASE_URL
+const CV_URL = `${BASE}CV_Nala_Rehareha.pdf`
 
 export const fr = {
   meta: {
@@ -84,7 +86,7 @@ export const fr = {
     items: [
       {
         org: 'Smartelia',
-        icon: '/logos/smartelia.png',
+        icon: `${BASE}logos/smartelia.png`,
         typeBadge: 'Pro',
         statusBadge: 'En cours',
         done: false,
@@ -115,7 +117,7 @@ export const fr = {
       },
       {
         org: 'Virtuocode',
-        icon: '/logos/virtuocode.png',
+        icon: `${BASE}logos/virtuocode.png`,
         typeBadge: 'Pro',
         statusBadge: 'Terminé',
         done: true,
@@ -280,7 +282,7 @@ export const fr = {
         role: 'Agentic AI Engineer & Full-Stack Developer',
         company: 'Smartelia',
         companyUrl: 'https://smartelia.com',
-        logo: '/logos/smartelia.png',
+        logo: `${BASE}logos/smartelia.png`,
         location: '',
         achievements: [
           'Conception d’une plateforme IA multi-agents avec Claude qui automatise la production des catalogues marketplace, de la structuration des données et l’association d’images jusqu’au contenu SEO et à la génération des matrices. Objectif : une production des matrices 75 % plus rapide (4×) pour les équipes Catalogue.',
@@ -297,7 +299,7 @@ export const fr = {
         role: 'Data & AI Engineering Intern',
         company: 'Virtuocode',
         companyUrl: 'https://virtuocode.ai',
-        logo: '/logos/virtuocode.png',
+        logo: `${BASE}logos/virtuocode.png`,
         location: '',
         achievements: [
           'Conception d’un agent de développement IA entièrement autonome qui convertit les tâches Monday.com directement en pull requests GitHub prêtes pour la production, en s’appuyant sur les LLM Claude et OpenAI dans un pipeline LangGraph, selon un workflow rigoureux en plusieurs étapes : analyse de code, implémentation, QA automatisée, tests navigateur et validation humaine.',
@@ -332,7 +334,7 @@ export const fr = {
         degree: 'Master Informatique MIAGE – MBDS',
         school: 'Université Côte d’Azur',
         schoolUrl: 'https://univ-cotedazur.fr',
-        logo: '/logos/uca.png',
+        logo: `${BASE}logos/uca.png`,
         highlight: '', // ⚠️ ajoute une distinction si tu en as une (ex. « Major de promotion »)
         details: [
           'Parcours MBDS (Mobiquité, Big Data et Intégration de Systèmes) : Big Data, data engineering et analyse de données.',
@@ -345,7 +347,7 @@ export const fr = {
         degree: 'Licence Informatique, option Développement',
         school: 'IT University Madagascar',
         schoolUrl: 'https://www.ituniversity.mg',
-        logo: '/logos/it-university.png',
+        logo: `${BASE}logos/it-university.png`,
         highlight: '',
         details: [
           'Fondamentaux du génie logiciel, des algorithmes et de la conception de systèmes.',
